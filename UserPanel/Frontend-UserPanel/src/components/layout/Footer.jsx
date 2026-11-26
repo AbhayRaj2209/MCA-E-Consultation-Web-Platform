@@ -1,5 +1,6 @@
 import React from "react";
 import { Mail, MapPin } from "lucide-react";
+import { Link } from "react-router-dom";
 
 export const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -28,24 +29,24 @@ export const Footer = () => {
             <h3 className="text-sm font-bold text-white mb-2">Quick Links</h3>
             <ul className="space-y-1 text-xs">
               <li>
-                <a href="/econsultation-landing" className="text-gray-300 hover:text-white transition-colors">
+                <Link to="/econsultation-landing" className="text-gray-300 hover:text-white transition-colors">
                   Home
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="/consultation-listing" className="text-gray-300 hover:text-white transition-colors">
+                <Link to="/consultation-listing" className="text-gray-300 hover:text-white transition-colors">
                   Consultation Listing
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="/supported-ministeries" className="text-gray-300 hover:text-white transition-colors">
+                <Link to="/supported-ministeries" className="text-gray-300 hover:text-white transition-colors">
                   Supported Ministries
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="/how-it-works" className="text-gray-300 hover:text-white transition-colors">
+                <Link to="/how-it-works" className="text-gray-300 hover:text-white transition-colors">
                   How SAARANSH Works
-                </a>
+                </Link>
               </li>
               <li>
                 <a href="#" className="text-gray-300 hover:text-white transition-colors">

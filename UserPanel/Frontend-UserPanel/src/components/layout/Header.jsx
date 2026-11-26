@@ -1,7 +1,7 @@
 import React from "react";
 import { MessageCircle, Search } from "lucide-react";
 import { Input } from "@/components/ui/input";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { GOI_LOGO as goiLogo } from "@/config/constants";
 
 export const Header = () => {
@@ -65,19 +65,19 @@ export const Header = () => {
         <div className="container mx-auto px-4">
           <ul className="flex space-x-0">
             <li>
-              <a href="/econsultation-landing" className="block px-4 py-3 text-white hover:bg-gov-blue text-sm">
+              <Link to="/econsultation-landing" className="block px-4 py-3 text-white hover:bg-gov-blue text-sm">
                 Home
-              </a>
+              </Link>
             </li>
             <li>
-              <a href="/consultation-listing" className="block px-4 py-3 text-white hover:bg-gov-blue text-sm">
+              <Link to="/consultation-listing" className="block px-4 py-3 text-white hover:bg-gov-blue text-sm">
                 Consultation Listing
-              </a>
+              </Link>
             </li>
             <li>
-              <a href="/assistant" className="block px-4 py-3 text-white hover:bg-gov-blue text-sm">
+              <Link to="/assistant" className="block px-4 py-3 text-white hover:bg-gov-blue text-sm">
                 Ask Saaransh
-              </a>
+              </Link>
             </li>
           </ul>
         </div>

@@ -1,5 +1,6 @@
 import React from "react";
 import { ChevronRight } from "lucide-react";
+import { Link } from "react-router-dom";
 
 export const Breadcrumb = ({ items }) => {
   return (
@@ -10,9 +11,9 @@ export const Breadcrumb = ({ items }) => {
             <li key={index} className="flex items-center">
               {index > 0 && <ChevronRight className="h-4 w-4 mx-2 text-muted-foreground" />}
               {item.href ? (
-                <a href={item.href} className="text-gov-blue hover:underline">
+                <Link to={item.href} className="text-gov-blue hover:underline">
                   {item.label}
-                </a>
+                </Link>
               ) : (
                 <span className="text-muted-foreground">{item.label}</span>
               )}
